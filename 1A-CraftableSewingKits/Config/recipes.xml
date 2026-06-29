@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<configs>
+
+	<append xpath="/recipes">
+		<recipe name="resourceSewingKit" count="1" craft_time="12" craft_area="workbench" tags="craftableSewingKits,learnable,workbenchCrafting">
+			<ingredient name="resourceCloth" count="25"/>
+			<ingredient name="resourceScrapPolymers" count="5"/>
+			<ingredient name="resourceLeather" count="4"/>
+			<ingredient name="resourceDuctTape" count="1"/>
+			<ingredient name="resourceForgedIron" count="1"/>
+		</recipe>
+	</append>
+
+</configs>
+
